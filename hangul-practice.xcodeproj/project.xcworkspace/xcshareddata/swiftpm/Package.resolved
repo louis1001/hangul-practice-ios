@@ -1,5 +1,15 @@
 {
+  "originHash" : "5895687ee22a20dc6d7bec75365a0c65a3af9a4224535b80069dbf90954da0c3",
   "pins" : [
+    {
+      "identity" : "hangul-dis-assemble",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/louis1001/hangul-dis-assemble",
+      "state" : {
+        "branch" : "main",
+        "revision" : "a9bbe9a8423f5c0b3d73d8bd8f96786afc2c0b3a"
+      }
+    },
     {
       "identity" : "swiftytranslate",
       "kind" : "remoteSourceControl",
@@ -10,5 +20,5 @@
       }
     }
   ],
-  "version" : 2
+  "version" : 3
 }

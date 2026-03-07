@@ -21,7 +21,11 @@ func playAsAudio(word: String, speed: Double = 1) {
     utterance.voice = AVSpeechSynthesisVoice(language: "ko-KR")
     utterance.rate = Float(speed) * AVSpeechUtteranceDefaultSpeechRate
     
-    if !synthesizer.isSpeaking {
-        synthesizer.speak(utterance)
+    DispatchQueue.global(qos: .background).async {
+        if !synthesizer.isSpeaking {
+            DispatchQueue.main.async {
+                synthesizer.speak(utterance)
+            }
+        }
     }
 }

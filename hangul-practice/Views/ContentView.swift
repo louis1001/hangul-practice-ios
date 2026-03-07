@@ -11,6 +11,8 @@ import AVFoundation
 struct ContentView: View {
     @StateObject private var container = WordViewModel()
     
+    @ObservedObject var storeKitViewModel: StoreKitViewModel
+    
     @State private var isIpad = false
     
     @State private var showingInfo = false
@@ -62,15 +64,9 @@ struct ContentView: View {
         }
         .frame(minWidth: 0, maxWidth: .infinity, minHeight: 0, maxHeight: .infinity)
         .background(backgroundColor.ignoresSafeArea())
-        .sheet(isPresented: $showingInfo) { InformationView() }
+        .sheet(isPresented: $showingInfo) { InformationView(storeKitViewModel: storeKitViewModel) }
         .onAppear {
             try? container.fetchWords()
         }
-    }
-}
-
-struct ContentView_Previews: PreviewProvider {
-    static var previews: some View {
-        ContentView()
     }
 }

@@ -10,7 +10,7 @@ import SwiftUI
 struct InformationView: View {
     @Environment(\.colorScheme) private var colorScheme
     
-    @EnvironmentObject private var storeKitViewModel: StoreKitViewModel
+    @ObservedObject var storeKitViewModel: StoreKitViewModel
     
     private var darkerBackground: Color {
         colorScheme == .dark

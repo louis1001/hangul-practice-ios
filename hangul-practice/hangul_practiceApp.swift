@@ -14,8 +14,7 @@ struct hangul_practiceApp: App {
     
     var body: some Scene {
         WindowGroup {
-            ContentView()
-                .environmentObject(storeKitViewModel)
+            ContentView(storeKitViewModel: storeKitViewModel)
                 .onAppear {
                     Task {
                         try await storeKitViewModel.fetchProducts()
