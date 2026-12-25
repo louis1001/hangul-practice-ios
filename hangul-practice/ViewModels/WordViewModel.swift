@@ -28,11 +28,7 @@ class WordViewModel: ObservableObject {
         
         let contents = try String(contentsOf: path)
 
-        var words = contents.components(separatedBy: "\n")
-            .filter { !$0.localizedCaseInsensitiveContains("_") }
-        words.removeFirst()
-        
-        self.words = words
+        self.words = WordFilter.filterWords(from: contents)
         self.pickRandom()
     }
     
@@ -58,13 +54,13 @@ class WordViewModel: ObservableObject {
             self.translation = ""
             self.decomposition = []
         }
-        guard words != nil else {
+        guard let words, !words.isEmpty else {
             randomWord = ""
             return
         }
         let random = Int.random(in: 0..<words.count)
-        
-        let pickedWord = self.words[random]// "포도동포도동"//
+
+        let pickedWord = words[random]
         
         Task {
             let decomposed = await Jamo.shared.decompose(pickedWord) ?? []
