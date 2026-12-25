@@ -56,6 +56,7 @@ struct PackDetailView: View {
                     Text(item.meaning.value(for: locale))
                         .font(.body)
                         .foregroundStyle(.primary)
+                        .fixedSize(horizontal: false, vertical: true)
                 }
 
                 Spacer(minLength: 8)
@@ -69,6 +70,8 @@ struct PackDetailView: View {
                     }
                     .buttonStyle(.bordered)
                     .buttonBorderShape(.capsule)
+                    .lineLimit(1)
+                    .fixedSize()
                     .accessibilityLabel("Play \(item.hangul) at normal speed")
 
                     Button {
@@ -90,6 +93,8 @@ struct PackDetailView: View {
                     }
                     .buttonStyle(.bordered)
                     .buttonBorderShape(.capsule)
+                    .lineLimit(1)
+                    .fixedSize()
                     .accessibilityLabel("Play \(item.hangul) at slow speed")
                 }
             }
@@ -98,6 +103,7 @@ struct PackDetailView: View {
                 Text(note.value(for: locale))
                     .font(.footnote)
                     .foregroundStyle(.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
                     .frame(maxWidth: .infinity, alignment: .leading)
                     .padding(10)
                     .background(Color.secondary.opacity(0.1), in: RoundedRectangle(cornerRadius: 8, style: .continuous))

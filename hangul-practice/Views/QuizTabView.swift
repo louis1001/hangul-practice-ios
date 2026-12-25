@@ -162,23 +162,14 @@ struct QuizTabView: View {
                 .font(.headline)
                 .foregroundStyle(.secondary)
 
-            HStack(spacing: 12) {
-                Button("Practice Again") {
-                    if let lastPack {
-                        vm.startQuiz(pack: lastPack, mode: selectedMode)
-                    } else {
-                        let started = (try? vm.startWeakCharacterDrill(allPacks: packs, mode: selectedMode)) ?? false
-                        if !started {
-                            vm.reset()
-                        }
-                    }
+            ViewThatFits(in: .horizontal) {
+                HStack(spacing: 12) {
+                    completionActionButtons(vm: vm)
                 }
-                .buttonStyle(.borderedProminent)
 
-                Button("Choose Another Pack") {
-                    vm.reset()
+                VStack(spacing: 10) {
+                    completionActionButtons(vm: vm)
                 }
-                .buttonStyle(.bordered)
             }
         }
         .padding(24)
@@ -188,6 +179,26 @@ struct QuizTabView: View {
             RoundedRectangle(cornerRadius: 18, style: .continuous)
                 .strokeBorder(Color.secondary.opacity(0.18), lineWidth: 1)
         )
+    }
+
+    @ViewBuilder
+    private func completionActionButtons(vm: QuizViewModel) -> some View {
+        Button("Practice Again") {
+            if let lastPack {
+                vm.startQuiz(pack: lastPack, mode: selectedMode)
+            } else {
+                let started = (try? vm.startWeakCharacterDrill(allPacks: packs, mode: selectedMode)) ?? false
+                if !started {
+                    vm.reset()
+                }
+            }
+        }
+        .buttonStyle(.borderedProminent)
+
+        Button("Choose Another Pack") {
+            vm.reset()
+        }
+        .buttonStyle(.bordered)
     }
 
     private func activeQuestionView(vm: QuizViewModel, question: QuizQuestion) -> some View {
@@ -245,11 +256,15 @@ struct QuizTabView: View {
                         SpeechPlayer.shared.speak(question.item.hangul, speed: .normal)
                     }
                     .buttonStyle(.borderedProminent)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.85)
 
                     Button("0.5x Slow", systemImage: "tortoise.fill") {
                         SpeechPlayer.shared.speak(question.item.hangul, speed: .slow)
                     }
                     .buttonStyle(.bordered)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.85)
                 }
             } else {
                 Text(question.item.hangul)
@@ -288,11 +303,15 @@ struct QuizTabView: View {
                     Text(choice.pronunciationHint(for: locale))
                         .font(.headline)
                         .foregroundStyle(.primary)
+                        .lineLimit(2)
+                        .minimumScaleFactor(0.8)
                         .multilineTextAlignment(.center)
 
                     Text(choice.meaning.value(for: locale))
                         .font(.subheadline)
                         .foregroundStyle(.secondary)
+                        .lineLimit(2)
+                        .minimumScaleFactor(0.8)
                         .multilineTextAlignment(.center)
                 }
             }
@@ -405,10 +424,12 @@ struct QuizTabView: View {
                     Text("Drill Weak Characters")
                         .font(.headline)
                         .foregroundStyle(.primary)
+                        .fixedSize(horizontal: false, vertical: true)
 
                     Text("Focus on characters below 75% accuracy")
                         .font(.subheadline)
                         .foregroundStyle(.secondary)
+                        .fixedSize(horizontal: false, vertical: true)
                 }
 
                 Spacer()

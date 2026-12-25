@@ -47,6 +47,7 @@
 		96002519E0D0FF4CD6FD9DE6 /* ActionButtons.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33B4E93ED11DAD30D15FCF8A /* ActionButtons.swift */; };
 		9972237E58B84642BDEFBB8A /* WordViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE9DB6A20D6DCC305A4BE5AC /* WordViewModel.swift */; };
 		A972663FACBACBFC3E586A08 /* Details.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8951F563AC0CBEBA14496891 /* Details.swift */; };
+		AEEDA42CE7B218C3C5FF5DB2 /* MultiLocaleLayoutTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FE5A6598C41C7494CC0825A /* MultiLocaleLayoutTests.swift */; };
 		B65D43730DC840F4DFD9BC29 /* MasteryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9098656C6DEC878DBF8B56B5 /* MasteryStore.swift */; };
 		BBE4D35D919D8846FF41D69C /* hangul_practiceApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 051CBFB9C69E366D54F085E8 /* hangul_practiceApp.swift */; };
 		BC6844DDA11BC05B32A6A0C2 /* kodict_entry.txt in Resources */ = {isa = PBXBuildFile; fileRef = B124D5FF4D3357C0A17C1565 /* kodict_entry.txt */; };
@@ -90,6 +91,7 @@
 		332F4DAA1B163C92B5ECEC79 /* WordFilterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordFilterTests.swift; sourceTree = "<group>"; };
 		33B4E93ED11DAD30D15FCF8A /* ActionButtons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActionButtons.swift; sourceTree = "<group>"; };
 		35D6E129E453131156F682D4 /* MonetizationConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonetizationConfig.swift; sourceTree = "<group>"; };
+		3FE5A6598C41C7494CC0825A /* MultiLocaleLayoutTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MultiLocaleLayoutTests.swift; sourceTree = "<group>"; };
 		43E02617558581B202A3FD1D /* ReadTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadTabView.swift; sourceTree = "<group>"; };
 		471688C29B9EF8B0ED119A2C /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		4745A5FDB4A06A7DF72EABFA /* WordFilter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordFilter.swift; sourceTree = "<group>"; };
@@ -188,6 +190,7 @@
 				2B0B6430A2E865AEB43D481B /* LocalizationTests.swift */,
 				89F3E7F5241B0D5AC613EEBC /* MasteryStoreTests.swift */,
 				1DFCE85F474FDB1A503B78C9 /* MonetizationConfigTests.swift */,
+				3FE5A6598C41C7494CC0825A /* MultiLocaleLayoutTests.swift */,
 				A6DC251E285B3CD605451840 /* PackCatalogTests.swift */,
 				9DAF449712B4579E2E6AFCE7 /* PaywallWiringTests.swift */,
 				878A910E7861A1012B7049BC /* PurchaseManagerTests.swift */,
@@ -467,6 +470,7 @@
 				68F6C8743AACF2EFDDB5274F /* LocalizationTests.swift in Sources */,
 				855B9D3E3E33F6EC3DACCBBF /* MasteryStoreTests.swift in Sources */,
 				F2A33A32BC1120067803D4F0 /* MonetizationConfigTests.swift in Sources */,
+				AEEDA42CE7B218C3C5FF5DB2 /* MultiLocaleLayoutTests.swift in Sources */,
 				3A583BE2B35401A0B6E60FBD /* PackCatalogTests.swift in Sources */,
 				F056928EA1CB88786C9F4A6C /* PaywallWiringTests.swift in Sources */,
 				6E18ADF95A4D4C57383CF5E4 /* PurchaseManagerTests.swift in Sources */,

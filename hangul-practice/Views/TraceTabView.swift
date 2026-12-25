@@ -153,6 +153,7 @@ struct TraceTabView: View {
                 Text(item.meaning.value(for: locale))
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
             }
 
             Spacer()
@@ -289,6 +290,8 @@ struct TraceTabView: View {
             .buttonStyle(.bordered)
             .buttonBorderShape(.capsule)
             .font(.subheadline.weight(.semibold))
+            .lineLimit(1)
+            .fixedSize()
             .accessibilityLabel("Play \(item.hangul) at normal speed")
 
             Button("0.5x", systemImage: "tortoise.fill") {
@@ -297,6 +300,8 @@ struct TraceTabView: View {
             .buttonStyle(.bordered)
             .buttonBorderShape(.capsule)
             .font(.subheadline.weight(.semibold))
+            .lineLimit(1)
+            .fixedSize()
             .accessibilityLabel("Play \(item.hangul) at slow speed")
         }
     }

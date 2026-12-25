@@ -135,10 +135,13 @@ struct InformationView: View {
                     .foregroundStyle(.red)
             }
 
-            HStack(spacing: 16) {
-                Link("Terms of Use", destination: MonetizationConfig.termsURL)
-                Link("Privacy Policy", destination: MonetizationConfig.privacyURL)
-                Link("Support", destination: MonetizationConfig.supportURL)
+            ViewThatFits(in: .horizontal) {
+                HStack(spacing: 16) {
+                    legalLinks
+                }
+                VStack(alignment: .leading, spacing: 8) {
+                    legalLinks
+                }
             }
             .font(.caption)
             .foregroundStyle(.secondary)
@@ -147,5 +150,12 @@ struct InformationView: View {
         .padding()
         .background(darkerBackground)
         .clipShape(RoundedRectangle(cornerRadius: 12))
+    }
+
+    @ViewBuilder
+    private var legalLinks: some View {
+        Link("Terms of Use", destination: MonetizationConfig.termsURL)
+        Link("Privacy Policy", destination: MonetizationConfig.privacyURL)
+        Link("Support", destination: MonetizationConfig.supportURL)
     }
 }

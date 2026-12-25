@@ -104,6 +104,7 @@ struct PacksView: View {
                             .padding(.horizontal, 8)
                             .padding(.vertical, 4)
                             .background(Color.secondary.opacity(0.15), in: Capsule())
+                            .fixedSize()
                     }
                 }
 
@@ -111,6 +112,8 @@ struct PacksView: View {
                     Text(pack.title.value(for: locale))
                         .font(.headline)
                         .foregroundStyle(.primary)
+                        .lineLimit(2)
+                        .minimumScaleFactor(0.85)
                         .multilineTextAlignment(.leading)
 
                     Text(pack.subtitle.value(for: locale))
