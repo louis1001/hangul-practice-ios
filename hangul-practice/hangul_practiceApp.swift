@@ -6,6 +6,7 @@
 //
 
 import RevenueCat
+import SwiftData
 import SwiftUI
 
 @main
@@ -53,5 +54,6 @@ struct hangul_practiceApp: App {
                     }
                 }
         }
+        .modelContainer(for: [CharacterMastery.self, QuizSessionRecord.self])
     }
 }
