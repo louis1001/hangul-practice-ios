@@ -15,10 +15,16 @@ class WordViewModel: ObservableObject {
     
     @Published private(set) var decomposition: [String] = []
     
-    init() {
+    private let locale: Locale
 
+    init(locale: Locale = .current) {
+        self.locale = locale
     }
-    
+
+    var translationTargetLanguage: String {
+        LocaleMapper.translationTarget(for: locale)
+    }
+
     @Published var translation: String = ""
 
     func fetchWords() throws {
@@ -35,7 +41,7 @@ class WordViewModel: ObservableObject {
     func getTranslation(for word: String) async {
         do {
             
-            let result = try await SwiftyTranslate.translate(text: word, from: "ko", to: "en")
+            let result = try await SwiftyTranslate.translate(text: word, from: "ko", to: translationTargetLanguage)
             
             guard word == randomWord else {
                 return

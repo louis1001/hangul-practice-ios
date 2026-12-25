@@ -24,6 +24,7 @@
 		5A249520896D3A6D6E366A5E /* InformationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BCF0EE60DA1F25248343349 /* InformationView.swift */; };
 		5BE92E0580A333AB82334412 /* PackModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDD0B285B096D8AFF7EBBF67 /* PackModels.swift */; };
 		5D8D1EAF44197DBCB6FA3D11 /* SwiftyTranslate in Frameworks */ = {isa = PBXBuildFile; productRef = E39374F6394E232F740CABEE /* SwiftyTranslate */; };
+		5EC86F244A05C0B14600FE1E /* LocaleMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAB96ABF0C378F78F4E76AE3 /* LocaleMapper.swift */; };
 		62D8675F81E18D1207238BCF /* WordFilterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 332F4DAA1B163C92B5ECEC79 /* WordFilterTests.swift */; };
 		64B8C0067F44EE99F08ADD09 /* PurchaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62FA11D09F2F967731B05DE8 /* PurchaseManager.swift */; };
 		69E5BBE9446AE94F3484B925 /* StoreKitConfigTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECAB44C294D1467D77C9AC05 /* StoreKitConfigTests.swift */; };
@@ -45,6 +46,7 @@
 		BDA521D9BD61AF6F0EF38E23 /* ShareSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEC5452FCBF265CE1FF5ED6A /* ShareSheet.swift */; };
 		BEE88FE480423D24E1550E7B /* PackCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93D060559BF1B4059E955387 /* PackCatalog.swift */; };
 		D1345668C6AB9DCB72D03F09 /* WordFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4745A5FDB4A06A7DF72EABFA /* WordFilter.swift */; };
+		DC70285702C6432504566055 /* SpeechAndLocaleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA115BC0C0B6A0D045F36461 /* SpeechAndLocaleTests.swift */; };
 		E4A4B57EAC6FBD40317F81EE /* HangulPracticeInApp.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 756DEADCF8B1BB608C75542B /* HangulPracticeInApp.storekit */; };
 		F056928EA1CB88786C9F4A6C /* PaywallWiringTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DAF449712B4579E2E6AFCE7 /* PaywallWiringTests.swift */; };
 		F2A33A32BC1120067803D4F0 /* MonetizationConfigTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DFCE85F474FDB1A503B78C9 /* MonetizationConfigTests.swift */; };
@@ -91,10 +93,12 @@
 		A6DC251E285B3CD605451840 /* PackCatalogTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PackCatalogTests.swift; sourceTree = "<group>"; };
 		A9A52E2F9DCEE48728DA646B /* StoreKitSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreKitSupport.swift; sourceTree = "<group>"; };
 		B124D5FF4D3357C0A17C1565 /* kodict_entry.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = kodict_entry.txt; sourceTree = "<group>"; };
+		BA115BC0C0B6A0D045F36461 /* SpeechAndLocaleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechAndLocaleTests.swift; sourceTree = "<group>"; };
 		BEC5452FCBF265CE1FF5ED6A /* ShareSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareSheet.swift; sourceTree = "<group>"; };
 		C25E0508A7544D3B5FAF3B34 /* FoundingLearnerSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoundingLearnerSheetView.swift; sourceTree = "<group>"; };
 		C5FDEE732AD821F112D0004C /* KoreanWord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoreanWord.swift; sourceTree = "<group>"; };
 		D37DB3986646BE1DB58B875D /* hangul-practice.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = "hangul-practice.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DAB96ABF0C378F78F4E76AE3 /* LocaleMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocaleMapper.swift; sourceTree = "<group>"; };
 		DAD4D124BE350A2FDA115AE7 /* SpeechSynthesis.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechSynthesis.swift; sourceTree = "<group>"; };
 		DE9DB6A20D6DCC305A4BE5AC /* WordViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordViewModel.swift; sourceTree = "<group>"; };
 		E64243F60379993683C96C6F /* View+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+Extension.swift"; sourceTree = "<group>"; };
@@ -126,6 +130,7 @@
 				8FDC5F55EC325D48623FA71C /* DictionaryReference.swift */,
 				111C6ABB6BC1DC2EDEB60833 /* IpadCheck.swift */,
 				EA28EFE9D7EED0E72A9368A2 /* Jamo.swift */,
+				DAB96ABF0C378F78F4E76AE3 /* LocaleMapper.swift */,
 				35D6E129E453131156F682D4 /* MonetizationConfig.swift */,
 				BEC5452FCBF265CE1FF5ED6A /* ShareSheet.swift */,
 				DAD4D124BE350A2FDA115AE7 /* SpeechSynthesis.swift */,
@@ -160,6 +165,7 @@
 				A6DC251E285B3CD605451840 /* PackCatalogTests.swift */,
 				9DAF449712B4579E2E6AFCE7 /* PaywallWiringTests.swift */,
 				878A910E7861A1012B7049BC /* PurchaseManagerTests.swift */,
+				BA115BC0C0B6A0D045F36461 /* SpeechAndLocaleTests.swift */,
 				ECAB44C294D1467D77C9AC05 /* StoreKitConfigTests.swift */,
 				332F4DAA1B163C92B5ECEC79 /* WordFilterTests.swift */,
 			);
@@ -386,6 +392,7 @@
 				0A2BC72B35462DFE54F0F83C /* Jamo.swift in Sources */,
 				704D0628685EA8762E347F92 /* JamoList.swift in Sources */,
 				913DDF56F1DCE4355C0B76C2 /* KoreanWord.swift in Sources */,
+				5EC86F244A05C0B14600FE1E /* LocaleMapper.swift in Sources */,
 				4C071007F3E708B3D1FF07BA /* MasteryModels.swift in Sources */,
 				B65D43730DC840F4DFD9BC29 /* MasteryStore.swift in Sources */,
 				033E401D966C9CA4814EEA57 /* MonetizationConfig.swift in Sources */,
@@ -413,6 +420,7 @@
 				3A583BE2B35401A0B6E60FBD /* PackCatalogTests.swift in Sources */,
 				F056928EA1CB88786C9F4A6C /* PaywallWiringTests.swift in Sources */,
 				6E18ADF95A4D4C57383CF5E4 /* PurchaseManagerTests.swift in Sources */,
+				DC70285702C6432504566055 /* SpeechAndLocaleTests.swift in Sources */,
 				69E5BBE9446AE94F3484B925 /* StoreKitConfigTests.swift in Sources */,
 				62D8675F81E18D1207238BCF /* WordFilterTests.swift in Sources */,
 			);
