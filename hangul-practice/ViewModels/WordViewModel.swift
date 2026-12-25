@@ -27,6 +27,12 @@ class WordViewModel: ObservableObject {
 
     @Published var translation: String = ""
 
+    func applySampleWord(_ word: String, decomposition: [String], translation: String) {
+        self.randomWord = word
+        self.decomposition = decomposition
+        self.translation = translation
+    }
+
     func fetchWords() throws {
         guard let path = Bundle.main.url(forResource: "kodict_entry", withExtension: "txt") else {
             return

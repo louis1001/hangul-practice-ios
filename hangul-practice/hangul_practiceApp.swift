@@ -15,6 +15,8 @@ struct hangul_practiceApp: App {
     @State private var storeKitTaskHandler: Task<Void, Error>?
     @State private var purchaseManager = PurchaseManager()
 
+    private let screenshotConfig = ScreenshotConfig.current
+
     private var foundingLearnerSheetBinding: Binding<Bool> {
         Binding(
             get: { purchaseManager.shouldShowFoundingLearnerGift },
@@ -37,11 +39,20 @@ struct hangul_practiceApp: App {
     
     var body: some Scene {
         WindowGroup {
-            ContentView(storeKitViewModel: storeKitViewModel)
-                .environment(purchaseManager)
-                .task {
+            ContentView(
+                storeKitViewModel: storeKitViewModel,
+                screenshotConfig: screenshotConfig
+            )
+            .environment(purchaseManager)
+            .task {
+                if screenshotConfig.isEnabled {
+                    if screenshotConfig.unlockPro {
+                        purchaseManager.applyEntitlementStatus(true)
+                    }
+                } else {
                     await purchaseManager.start()
                 }
+            }
                 .sheet(isPresented: foundingLearnerSheetBinding) {
                     FoundingLearnerSheetView()
                         .environment(purchaseManager)

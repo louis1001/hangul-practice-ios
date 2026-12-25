@@ -2,11 +2,13 @@ import SwiftUI
 
 struct ReadTabView: View {
     @Environment(PurchaseManager.self) private var purchaseManager
+    @Environment(\.locale) private var locale
     @StateObject private var container = WordViewModel()
 
     @State private var isIpad = false
     @State private var showingPaywall = false
 
+    var screenshotConfig: ScreenshotConfig = .current
     var onShowInfo: () -> Void = {}
 
     var body: some View {
@@ -46,7 +48,13 @@ struct ReadTabView: View {
                     .environment(purchaseManager)
             }
             .onAppear {
-                if container.words == nil {
+                if screenshotConfig.isEnabled {
+                    container.applySampleWord(
+                        ScreenshotConfig.sampleWord,
+                        decomposition: ScreenshotConfig.sampleDecomposition,
+                        translation: ScreenshotConfig.sampleTranslation(for: locale)
+                    )
+                } else if container.words == nil {
                     try? container.fetchWords()
                 }
             }

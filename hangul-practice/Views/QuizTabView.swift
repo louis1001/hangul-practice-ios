@@ -33,6 +33,7 @@ struct QuizTabView: View {
     @Query(sort: \CharacterMastery.character) private var masteryItems: [CharacterMastery]
 
     private let packs: [StudyPack]
+    private let screenshotConfig: ScreenshotConfig
     @Binding private var pendingPack: StudyPack?
     var onShowInfo: () -> Void
 
@@ -52,10 +53,12 @@ struct QuizTabView: View {
     init(
         packs: [StudyPack]? = nil,
         pendingPack: Binding<StudyPack?> = .constant(nil),
+        screenshotConfig: ScreenshotConfig = .current,
         onShowInfo: @escaping () -> Void = {}
     ) {
         self.packs = packs ?? ((try? PackCatalog.loadPacks()) ?? [])
         self._pendingPack = pendingPack
+        self.screenshotConfig = screenshotConfig
         self.onShowInfo = onShowInfo
     }
 
@@ -94,6 +97,7 @@ struct QuizTabView: View {
             }
             .task {
                 _ = ensureViewModel()
+                seedScreenshotMasteryIfNeeded()
                 startPendingPackIfNeeded()
             }
             .onChange(of: pendingPack) { _, newPack in
@@ -487,6 +491,32 @@ struct QuizTabView: View {
         let created = QuizViewModel(masteryStore: MasteryStore(modelContext: modelContext))
         viewModel = created
         return created
+    }
+
+    private func seedScreenshotMasteryIfNeeded() {
+        guard screenshotConfig.isEnabled, masteryItems.isEmpty else {
+            return
+        }
+        let samples: [(String, Int, Int)] = [
+            ("ㄱ", 10, 9),
+            ("ㅏ", 8, 8),
+            ("ㄴ", 6, 4),
+            ("ㅓ", 5, 3),
+            ("ㄹ", 4, 1),
+            ("ㅅ", 10, 8)
+        ]
+        let now = Date()
+        for (character, attempts, correct) in samples {
+            modelContext.insert(
+                CharacterMastery(
+                    character: character,
+                    attemptCount: attempts,
+                    correctCount: correct,
+                    lastPracticedAt: now
+                )
+            )
+        }
+        try? modelContext.save()
     }
 
     private func startPendingPackIfNeeded() {
