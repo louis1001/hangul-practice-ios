@@ -13,6 +13,9 @@ packages:
   HangulDisAssemble:
     url: https://github.com/louis1001/hangul-dis-assemble
     branch: main
+  RevenueCat:
+    url: https://github.com/RevenueCat/purchases-ios-spm.git
+    from: "5.115.1"
 
 targets:
   hangul-practice:
@@ -51,6 +54,10 @@ targets:
     dependencies:
       - package: SwiftyTranslate
       - package: HangulDisAssemble
+      - package: RevenueCat
+        product: RevenueCat
+      - package: RevenueCat
+        product: RevenueCatUI
 
   hangul-practiceTests:
     type: bundle.unit-test
