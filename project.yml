@@ -5,6 +5,14 @@ options:
     iOS: "17.0"
   xcodeVersion: "26.2"
   createIntermediateGroups: true
+  knownRegions:
+    - en
+    - ja
+    - es
+    - es-MX
+    - de
+    - fr
+    - Base
 
 packages:
   SwiftyTranslate:
