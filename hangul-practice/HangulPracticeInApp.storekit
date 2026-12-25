@@ -18,6 +18,21 @@
       "productID" : "hangul_tipjar",
       "referenceName" : "Tip Jar",
       "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "24.99",
+      "familyShareable" : false,
+      "internalID" : "6851907555",
+      "localizations" : [
+        {
+          "description" : "Unlock all Pro packs, quizzes & tracing forever.",
+          "displayName" : "Pro Lifetime",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "hangul_pro_lifetime",
+      "referenceName" : "Hangul Practice Pro Lifetime",
+      "type" : "NonConsumable"
     }
   ],
   "settings" : {
@@ -26,7 +41,73 @@
     "_lastSynchronizedDate" : 690956594.04471695
   },
   "subscriptionGroups" : [
+    {
+      "id" : "22754122",
+      "localizations" : [
+        {
+          "customAppName" : "Hangul Practice",
+          "locale" : "en_US",
+          "name" : "Hangul Practice Pro"
+        }
+      ],
+      "name" : "Hangul Practice Pro",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
 
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "2.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "6851907560",
+          "localizations" : [
+            {
+              "description" : "Unlock all packs, audio quizzes & tracing monthly.",
+              "displayName" : "Pro Monthly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "hangul_pro_monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Hangul Practice Pro Monthly",
+          "subscriptionGroupID" : "22754122",
+          "type" : "RecurringSubscription"
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "14.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "6851907561",
+          "introductoryOffer" : {
+            "internalID" : "ANNUAL_TRIAL_3D",
+            "numberOfPeriods" : 1,
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P3D"
+          },
+          "localizations" : [
+            {
+              "description" : "All packs, audio quizzes & tracing. 3-day free trial.",
+              "displayName" : "Pro Annual",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "hangul_pro_annual",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Hangul Practice Pro Annual",
+          "subscriptionGroupID" : "22754122",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
   ],
   "version" : {
     "major" : 2,
