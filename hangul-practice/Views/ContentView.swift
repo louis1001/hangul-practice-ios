@@ -6,67 +6,72 @@
 //
 
 import SwiftUI
-import AVFoundation
+
+enum AppTab: String, CaseIterable, Hashable {
+    case read
+    case packs
+    case quiz
+    case trace
+}
 
 struct ContentView: View {
-    @StateObject private var container = WordViewModel()
-    
+    @Environment(PurchaseManager.self) private var purchaseManager
     @ObservedObject var storeKitViewModel: StoreKitViewModel
-    
-    @State private var isIpad = false
-    
+
+    private let packs: [StudyPack]
+
+    @State private var selectedTab: AppTab = .read
+    @State private var pendingQuizPack: StudyPack? = nil
     @State private var showingInfo = false
-    
-    private var backgroundColor: Color {
-        Color("BackgroundColor")
+
+    init(storeKitViewModel: StoreKitViewModel, packs: [StudyPack]? = nil) {
+        self.storeKitViewModel = storeKitViewModel
+        self.packs = packs ?? ((try? PackCatalog.loadPacks()) ?? [])
     }
-    
+
     var body: some View {
-        ZStack {
-            VStack {
-                IpadCheck(isIpad: $isIpad)
-                
-                JamoListSection(jamo: container.decomposition)
-                    .padding(.top, 30)
-                    .frame(maxWidth: 900)
-                
-                VStack(spacing: 20) {
-                    Spacer(minLength: 0)
-                        .frame(maxHeight: 15)
-                        .layoutPriority(-1)
-                    KoreanWordSection(word: container.randomWord)
-                    Spacer(minLength: 0)
-                        .frame(maxHeight: 15)
-                        .layoutPriority(-1)
-                    
-                    VStack(spacing: isIpad ? 30 : 20) {
-                        ActionButtonsSection(container: container)
-                        
-                        DetailsSection(container: container)
-                    }
-                    .frame(maxWidth: 600)
+        TabView(selection: $selectedTab) {
+            ReadTabView(onShowInfo: { showingInfo = true })
+                .tabItem {
+                    Label("Read", systemImage: "book.fill")
                 }
-                .padding(.horizontal, 35)
-                
-                Spacer()
+                .tag(AppTab.read)
+
+            PacksView(
+                packs: packs,
+                onShowInfo: { showingInfo = true },
+                onStartQuiz: { pack in
+                    pendingQuizPack = pack
+                    selectedTab = .quiz
+                }
+            )
+            .tabItem {
+                Label("Packs", systemImage: "square.grid.2x2.fill")
             }
-            .padding(.vertical)
-            
-            HStack {
-                Image(systemName: "info.circle")
-                    .asButton {
-                        showingInfo = true
-                    }
-                Spacer()
+            .tag(AppTab.packs)
+
+            QuizTabView(
+                packs: packs,
+                pendingPack: $pendingQuizPack,
+                onShowInfo: { showingInfo = true }
+            )
+            .tabItem {
+                Label("Quiz", systemImage: "headphones")
             }
-            .padding()
-            .frame(minHeight: 0, maxHeight: .infinity, alignment: .topLeading)
+            .tag(AppTab.quiz)
+
+            TraceTabView(
+                packs: packs,
+                onShowInfo: { showingInfo = true }
+            )
+            .tabItem {
+                Label("Trace", systemImage: "pencil.tip.crop.circle")
+            }
+            .tag(AppTab.trace)
         }
-        .frame(minWidth: 0, maxWidth: .infinity, minHeight: 0, maxHeight: .infinity)
-        .background(backgroundColor.ignoresSafeArea())
-        .sheet(isPresented: $showingInfo) { InformationView(storeKitViewModel: storeKitViewModel) }
-        .onAppear {
-            try? container.fetchWords()
+        .sheet(isPresented: $showingInfo) {
+            InformationView(storeKitViewModel: storeKitViewModel)
+                .environment(purchaseManager)
         }
     }
 }

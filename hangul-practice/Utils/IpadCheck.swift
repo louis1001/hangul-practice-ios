@@ -21,7 +21,7 @@ struct IpadCheck: View {
         VStack {}
             .frame(width: 0, height: 0)
             .onAppear(perform: setIsIpad)
-            .onChange(of: horizontalSizeClass) {_ in setIsIpad() }
-            .onChange(of: verticalSizeClass) {_ in setIsIpad() }
+            .onChange(of: horizontalSizeClass) { setIsIpad() }
+            .onChange(of: verticalSizeClass) { setIsIpad() }
     }
 }
