@@ -1,0 +1,12 @@
+# Local planning, specs, and workflow docs
+.local/
+
+# macOS
+.DS_Store
+
+# Xcode / SwiftPM
+DerivedData/
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+xcuserdata/
+.build/
