@@ -1,0 +1,5 @@
+appId: dev.louis1001.hangul
+---
+- waitForAnimationToEnd:
+    timeout: 8000
+- takeScreenshot: ${OUTPUT_NAME}
