@@ -1,0 +1,1423 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "core_consonants",
+      "icon": "character.book.closed",
+      "isPro": false,
+      "title": {
+        "en": "Basic Consonants",
+        "ja": "基本子音",
+        "es": "Consonantes básicas",
+        "de": "Grundkonsonanten",
+        "fr": "Consonnes de base"
+      },
+      "subtitle": {
+        "en": "14 essential Hangul consonants",
+        "ja": "ハングルの基本子音 14文字",
+        "es": "14 consonantes esenciales del hangul",
+        "de": "14 grundlegende Hangul-Konsonanten",
+        "fr": "14 consonnes essentielles du hangeul"
+      },
+      "items": [
+        {
+          "id": "cons_giyeok",
+          "hangul": "ㄱ",
+          "romanization": "g / k",
+          "katakana": "グ / ク",
+          "meaning": {
+            "en": "Giyeok (g/k sound)",
+            "ja": "キヨク (g/kの音)",
+            "es": "Giyeok (sonido g/k)",
+            "de": "Giyeok (g/k-Laut)",
+            "fr": "Giyeok (son g/k)"
+          },
+          "note": null
+        },
+        {
+          "id": "cons_nieun",
+          "hangul": "ㄴ",
+          "romanization": "n",
+          "katakana": "ヌ",
+          "meaning": {
+            "en": "Nieun (n sound)",
+            "ja": "ニウン (nの音)",
+            "es": "Nieun (sonido n)",
+            "de": "Nieun (n-Laut)",
+            "fr": "Nieun (son n)"
+          },
+          "note": null
+        },
+        {
+          "id": "cons_digeut",
+          "hangul": "ㄷ",
+          "romanization": "d / t",
+          "katakana": "ドゥ / トゥ",
+          "meaning": {
+            "en": "Digeut (d/t sound)",
+            "ja": "ティグッ (d/tの音)",
+            "es": "Digeut (sonido d/t)",
+            "de": "Digeut (d/t-Laut)",
+            "fr": "Digeut (son d/t)"
+          },
+          "note": null
+        },
+        {
+          "id": "cons_rieul",
+          "hangul": "ㄹ",
+          "romanization": "r / l",
+          "katakana": "ル (r/l)",
+          "meaning": {
+            "en": "Rieul (r/l sound)",
+            "ja": "リウル (r/lの音)",
+            "es": "Rieul (sonido r/l)",
+            "de": "Rieul (r/l-Laut)",
+            "fr": "Rieul (son r/l)"
+          },
+          "note": null
+        },
+        {
+          "id": "cons_mieum",
+          "hangul": "ㅁ",
+          "romanization": "m",
+          "katakana": "ム",
+          "meaning": {
+            "en": "Mieum (m sound)",
+            "ja": "ミウム (mの音)",
+            "es": "Mieum (sonido m)",
+            "de": "Mieum (m-Laut)",
+            "fr": "Mieum (son m)"
+          },
+          "note": null
+        },
+        {
+          "id": "cons_bieup",
+          "hangul": "ㅂ",
+          "romanization": "b / p",
+          "katakana": "ブ / プ",
+          "meaning": {
+            "en": "Bieup (b/p sound)",
+            "ja": "ピウプ (b/pの音)",
+            "es": "Bieup (sonido b/p)",
+            "de": "Bieup (b/p-Laut)",
+            "fr": "Bieup (son b/p)"
+          },
+          "note": null
+        },
+        {
+          "id": "cons_siot",
+          "hangul": "ㅅ",
+          "romanization": "s / sh",
+          "katakana": "ス / シ",
+          "meaning": {
+            "en": "Siot (s/sh sound)",
+            "ja": "シオッ (s/shの音)",
+            "es": "Siot (sonido s/sh)",
+            "de": "Siot (s/sh-Laut)",
+            "fr": "Siot (son s/ch)"
+          },
+          "note": null
+        },
+        {
+          "id": "cons_ieung",
+          "hangul": "ㅇ",
+          "romanization": "silent / ng",
+          "katakana": "無音 / ン",
+          "meaning": {
+            "en": "Ieung (silent initial, ng final)",
+            "ja": "イウン (初声は無音、終声はng)",
+            "es": "Ieung (muda al inicio, ng al final)",
+            "de": "Ieung (stumm am Anfang, ng am Ende)",
+            "fr": "Ieung (muet au début, ng en finale)"
+          },
+          "note": null
+        },
+        {
+          "id": "cons_jieut",
+          "hangul": "ㅈ",
+          "romanization": "j",
+          "katakana": "ジュ / チ",
+          "meaning": {
+            "en": "Jieut (j sound)",
+            "ja": "ジウッ (jの音)",
+            "es": "Jieut (sonido j)",
+            "de": "Jieut (j-Laut)",
+            "fr": "Jieut (son dj)"
+          },
+          "note": null
+        },
+        {
+          "id": "cons_chieut",
+          "hangul": "ㅊ",
+          "romanization": "ch",
+          "katakana": "チュ (有気音)",
+          "meaning": {
+            "en": "Chieut (aspirated ch sound)",
+            "ja": "チウッ (強いchの音)",
+            "es": "Chieut (sonido ch aspirado)",
+            "de": "Chieut (behauchtes ch)",
+            "fr": "Chieut (son tch aspiré)"
+          },
+          "note": null
+        },
+        {
+          "id": "cons_kieuk",
+          "hangul": "ㅋ",
+          "romanization": "k",
+          "katakana": "ク (有気音)",
+          "meaning": {
+            "en": "Kieuk (aspirated k sound)",
+            "ja": "キウク (強いkの音)",
+            "es": "Kieuk (sonido k aspirado)",
+            "de": "Kieuk (behauchtes k)",
+            "fr": "Kieuk (son k aspiré)"
+          },
+          "note": null
+        },
+        {
+          "id": "cons_tieut",
+          "hangul": "ㅌ",
+          "romanization": "t",
+          "katakana": "トゥ (有気音)",
+          "meaning": {
+            "en": "Tieut (aspirated t sound)",
+            "ja": "ティウッ (強いtの音)",
+            "es": "Tieut (sonido t aspirado)",
+            "de": "Tieut (behauchtes t)",
+            "fr": "Tieut (son t aspiré)"
+          },
+          "note": null
+        },
+        {
+          "id": "cons_pieup",
+          "hangul": "ㅍ",
+          "romanization": "p",
+          "katakana": "プ (有気音)",
+          "meaning": {
+            "en": "Pieup (aspirated p sound)",
+            "ja": "ピウプ (強いpの音)",
+            "es": "Pieup (sonido p aspirado)",
+            "de": "Pieup (behauchtes p)",
+            "fr": "Pieup (son p aspiré)"
+          },
+          "note": null
+        },
+        {
+          "id": "cons_hieut",
+          "hangul": "ㅎ",
+          "romanization": "h",
+          "katakana": "フ (h)",
+          "meaning": {
+            "en": "Hieut (h sound)",
+            "ja": "ヒウッ (hの音)",
+            "es": "Hieut (sonido h)",
+            "de": "Hieut (h-Laut)",
+            "fr": "Hieut (son h)"
+          },
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "core_vowels",
+      "icon": "textformat.abc",
+      "isPro": false,
+      "title": {
+        "en": "Basic Vowels",
+        "ja": "基本母音",
+        "es": "Vocales básicas",
+        "de": "Grundvokale",
+        "fr": "Voyelles de base"
+      },
+      "subtitle": {
+        "en": "10 foundational Hangul vowels",
+        "ja": "ハングルの基本母音 10文字",
+        "es": "10 vocales fundamentales del hangul",
+        "de": "10 grundlegende Hangul-Vokale",
+        "fr": "10 voyelles fondamentales du hangeul"
+      },
+      "items": [
+        {
+          "id": "vowel_a",
+          "hangul": "ㅏ",
+          "romanization": "a",
+          "katakana": "ア",
+          "meaning": {
+            "en": "a (as in father)",
+            "ja": "ア (明るく開いた口)",
+            "es": "a (como en casa)",
+            "de": "a (wie in Vater)",
+            "fr": "a (comme dans papa)"
+          },
+          "note": null
+        },
+        {
+          "id": "vowel_ya",
+          "hangul": "ㅑ",
+          "romanization": "ya",
+          "katakana": "ヤ",
+          "meaning": {
+            "en": "ya (as in yard)",
+            "ja": "ヤ (y+ア)",
+            "es": "ya (como en ya)",
+            "de": "ya (wie in ja)",
+            "fr": "ya (comme dans yak)"
+          },
+          "note": null
+        },
+        {
+          "id": "vowel_eo",
+          "hangul": "ㅓ",
+          "romanization": "eo",
+          "katakana": "オ (口を縦に開く)",
+          "meaning": {
+            "en": "eo (open o, as in song)",
+            "ja": "オ (口を縦に大きく開くオ)",
+            "es": "eo (o abierta)",
+            "de": "eo (offenes o)",
+            "fr": "eo (o ouvert)"
+          },
+          "note": null
+        },
+        {
+          "id": "vowel_yeo",
+          "hangul": "ㅕ",
+          "romanization": "yeo",
+          "katakana": "ヨ (口を縦に開く)",
+          "meaning": {
+            "en": "yeo (y + open o)",
+            "ja": "ヨ (口を縦に大きく開くヨ)",
+            "es": "yeo (y + o abierta)",
+            "de": "yeo (j + offenes o)",
+            "fr": "yeo (y + o ouvert)"
+          },
+          "note": null
+        },
+        {
+          "id": "vowel_o",
+          "hangul": "ㅗ",
+          "romanization": "o",
+          "katakana": "オ (唇を丸く)",
+          "meaning": {
+            "en": "o (rounded, as in go)",
+            "ja": "オ (唇を丸くすぼめるオ)",
+            "es": "o (cerrada y redondeada)",
+            "de": "o (rundes o wie in Boot)",
+            "fr": "o (o fermé et arrondi)"
+          },
+          "note": null
+        },
+        {
+          "id": "vowel_yo",
+          "hangul": "ㅛ",
+          "romanization": "yo",
+          "katakana": "ヨ (唇を丸く)",
+          "meaning": {
+            "en": "yo (as in yoga)",
+            "ja": "ヨ (唇を丸くすぼめるヨ)",
+            "es": "yo (como en yo)",
+            "de": "yo (wie in Yoga)",
+            "fr": "yo (comme dans yoga)"
+          },
+          "note": null
+        },
+        {
+          "id": "vowel_u",
+          "hangul": "ㅜ",
+          "romanization": "u",
+          "katakana": "ウ (唇を前に)",
+          "meaning": {
+            "en": "u (as in moon)",
+            "ja": "ウ (唇を丸く突き出すウ)",
+            "es": "u (como en luna)",
+            "de": "u (wie in Mut)",
+            "fr": "ou (comme dans loup)"
+          },
+          "note": null
+        },
+        {
+          "id": "vowel_yu",
+          "hangul": "ㅠ",
+          "romanization": "yu",
+          "katakana": "ユ",
+          "meaning": {
+            "en": "yu (as in you)",
+            "ja": "ユ (唇を丸く突き出すユ)",
+            "es": "yu (como en yuca)",
+            "de": "yu (wie in Juni)",
+            "fr": "you (comme dans youpi)"
+          },
+          "note": null
+        },
+        {
+          "id": "vowel_eu",
+          "hangul": "ㅡ",
+          "romanization": "eu",
+          "katakana": "ウ (口を横に引く)",
+          "meaning": {
+            "en": "eu (flat lips, unrounded)",
+            "ja": "ウ (唇を横に引いて発音するウ)",
+            "es": "eu (u con labios planos)",
+            "de": "eu (ungespitztes u)",
+            "fr": "eu (u avec lèvres étirées)"
+          },
+          "note": null
+        },
+        {
+          "id": "vowel_i",
+          "hangul": "ㅣ",
+          "romanization": "i",
+          "katakana": "イ",
+          "meaning": {
+            "en": "i (as in machine)",
+            "ja": "イ (英語のeeに近いイ)",
+            "es": "i (como en cine)",
+            "de": "i (wie in Igel)",
+            "fr": "i (comme dans lit)"
+          },
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "double_consonants",
+      "icon": "bold",
+      "isPro": true,
+      "title": {
+        "en": "Double Consonants",
+        "ja": "濃音 (双子音)",
+        "es": "Consonantes dobles",
+        "de": "Doppelkonsonanten",
+        "fr": "Consonnes doubles"
+      },
+      "subtitle": {
+        "en": "5 tense consonants and 5 everyday words",
+        "ja": "5つの濃音とよく使う単語5選",
+        "es": "5 consonantes tensas y 5 palabras reales",
+        "de": "5 gespannte Konsonanten und 5 Alltagswörter",
+        "fr": "5 consonnes tendues et 5 mots courants"
+      },
+      "items": [
+        {
+          "id": "dcons_ssang_giyeok",
+          "hangul": "ㄲ",
+          "romanization": "kk",
+          "katakana": "ック (濃音)",
+          "meaning": {
+            "en": "Ssang-giyeok (tense kk)",
+            "ja": "サンギヨク (詰まる強いkの音)",
+            "es": "Ssang-giyeok (kk tensa)",
+            "de": "Ssang-giyeok (gespanntes kk)",
+            "fr": "Ssang-giyeok (kk tendu)"
+          },
+          "note": null
+        },
+        {
+          "id": "dcons_ssang_digeut",
+          "hangul": "ㄸ",
+          "romanization": "tt",
+          "katakana": "ットゥ (濃音)",
+          "meaning": {
+            "en": "Ssang-digeut (tense tt)",
+            "ja": "サンディグッ (詰まる強いtの音)",
+            "es": "Ssang-digeut (tt tensa)",
+            "de": "Ssang-digeut (gespanntes tt)",
+            "fr": "Ssang-digeut (tt tendu)"
+          },
+          "note": null
+        },
+        {
+          "id": "dcons_ssang_bieup",
+          "hangul": "ㅃ",
+          "romanization": "pp",
+          "katakana": "ップ (濃音)",
+          "meaning": {
+            "en": "Ssang-bieup (tense pp)",
+            "ja": "サンビウプ (詰まる強いpの音)",
+            "es": "Ssang-bieup (pp tensa)",
+            "de": "Ssang-bieup (gespanntes pp)",
+            "fr": "Ssang-bieup (pp tendu)"
+          },
+          "note": null
+        },
+        {
+          "id": "dcons_ssang_siot",
+          "hangul": "ㅆ",
+          "romanization": "ss",
+          "katakana": "ッス (濃音)",
+          "meaning": {
+            "en": "Ssang-siot (tense ss)",
+            "ja": "サンシオッ (詰まる強いsの音)",
+            "es": "Ssang-siot (ss tensa)",
+            "de": "Ssang-siot (gespanntes ss)",
+            "fr": "Ssang-siot (ss tendu)"
+          },
+          "note": null
+        },
+        {
+          "id": "dcons_ssang_jieut",
+          "hangul": "ㅉ",
+          "romanization": "jj",
+          "katakana": "ッチュ (濃音)",
+          "meaning": {
+            "en": "Ssang-jieut (tense jj)",
+            "ja": "サンジウッ (詰まる強いch/jの音)",
+            "es": "Ssang-jieut (jj tensa)",
+            "de": "Ssang-jieut (gespanntes jj)",
+            "fr": "Ssang-jieut (jj tendu)"
+          },
+          "note": null
+        },
+        {
+          "id": "dcons_kkachi",
+          "hangul": "까치",
+          "romanization": "kkachi",
+          "katakana": "ッカチ",
+          "meaning": {
+            "en": "magpie",
+            "ja": "カササギ",
+            "es": "urraca",
+            "de": "Elster",
+            "fr": "pie (oiseau)"
+          },
+          "note": null
+        },
+        {
+          "id": "dcons_ttalgi",
+          "hangul": "딸기",
+          "romanization": "ttalgi",
+          "katakana": "ッタルギ",
+          "meaning": {
+            "en": "strawberry",
+            "ja": "イチゴ",
+            "es": "fresa",
+            "de": "Erdbeere",
+            "fr": "fraise"
+          },
+          "note": null
+        },
+        {
+          "id": "dcons_ppang",
+          "hangul": "빵",
+          "romanization": "ppang",
+          "katakana": "ッパン",
+          "meaning": {
+            "en": "bread",
+            "ja": "パン",
+            "es": "pan",
+            "de": "Brot",
+            "fr": "pain"
+          },
+          "note": null
+        },
+        {
+          "id": "dcons_sseuda",
+          "hangul": "쓰다",
+          "romanization": "sseuda",
+          "katakana": "ッスダ",
+          "meaning": {
+            "en": "to write / bitter",
+            "ja": "書く / 苦い",
+            "es": "escribir / amargo",
+            "de": "schreiben / bitter",
+            "fr": "écrire / amer"
+          },
+          "note": null
+        },
+        {
+          "id": "dcons_jjada",
+          "hangul": "짜다",
+          "romanization": "jjada",
+          "katakana": "ッチャダ",
+          "meaning": {
+            "en": "salty",
+            "ja": "しょっぱい",
+            "es": "salado",
+            "de": "salzig",
+            "fr": "salé"
+          },
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "compound_vowels",
+      "icon": "sparkles",
+      "isPro": true,
+      "title": {
+        "en": "Compound Vowels",
+        "ja": "合成母音",
+        "es": "Vocales compuestas",
+        "de": "Zusammengesetzte Vokale",
+        "fr": "Voyelles composées"
+      },
+      "subtitle": {
+        "en": "11 combined vowels and diphthongs",
+        "ja": "11個の合成母音と二重母音",
+        "es": "11 vocales combinadas y diptongos",
+        "de": "11 kombinierte Vokale und Diphthonge",
+        "fr": "11 voyelles combinées et diphtongues"
+      },
+      "items": [
+        {
+          "id": "cvowel_ae",
+          "hangul": "ㅐ",
+          "romanization": "ae",
+          "katakana": "エ (口を広めに)",
+          "meaning": {
+            "en": "ae (like e in bet)",
+            "ja": "エ (口を広めに開けるエ)",
+            "es": "ae (como e abierta)",
+            "de": "ae (wie ä in Kälte)",
+            "fr": "ae (comme è ouvert)"
+          },
+          "note": null
+        },
+        {
+          "id": "cvowel_yae",
+          "hangul": "ㅒ",
+          "romanization": "yae",
+          "katakana": "イェ (口を広めに)",
+          "meaning": {
+            "en": "yae (y + ae)",
+            "ja": "イェ (y+エ)",
+            "es": "yae (como ye)",
+            "de": "yae (wie jä)",
+            "fr": "yae (comme yè)"
+          },
+          "note": null
+        },
+        {
+          "id": "cvowel_e",
+          "hangul": "ㅔ",
+          "romanization": "e",
+          "katakana": "エ",
+          "meaning": {
+            "en": "e (like e in set)",
+            "ja": "エ (日本語のエに近い音)",
+            "es": "e (como e en mesa)",
+            "de": "e (wie e in Bett)",
+            "fr": "e (comme é/è)"
+          },
+          "note": null
+        },
+        {
+          "id": "cvowel_ye",
+          "hangul": "ㅖ",
+          "romanization": "ye",
+          "katakana": "イェ",
+          "meaning": {
+            "en": "ye (as in yes)",
+            "ja": "イェ (y+エ)",
+            "es": "ye (como en hielo)",
+            "de": "ye (wie je)",
+            "fr": "ye (comme dans hier)"
+          },
+          "note": null
+        },
+        {
+          "id": "cvowel_wa",
+          "hangul": "ㅘ",
+          "romanization": "wa",
+          "katakana": "ワ",
+          "meaning": {
+            "en": "wa (o + a)",
+            "ja": "ワ (o+ア)",
+            "es": "wa (como ua en agua)",
+            "de": "wa (wie ua)",
+            "fr": "wa (comme oua)"
+          },
+          "note": null
+        },
+        {
+          "id": "cvowel_wae",
+          "hangul": "ㅙ",
+          "romanization": "wae",
+          "katakana": "ウェ",
+          "meaning": {
+            "en": "wae (o + ae)",
+            "ja": "ウェ (o+エ)",
+            "es": "wae (como ue)",
+            "de": "wae (wie uä)",
+            "fr": "wae (comme ouè)"
+          },
+          "note": null
+        },
+        {
+          "id": "cvowel_oe",
+          "hangul": "ㅚ",
+          "romanization": "oe",
+          "katakana": "ウェ",
+          "meaning": {
+            "en": "oe (pronounced like we)",
+            "ja": "ウェ (現代ではウェと発音)",
+            "es": "oe (suena como ue)",
+            "de": "oe (klingt wie ue)",
+            "fr": "oe (prononcé ouè)"
+          },
+          "note": null
+        },
+        {
+          "id": "cvowel_wo",
+          "hangul": "ㅝ",
+          "romanization": "wo",
+          "katakana": "ウォ",
+          "meaning": {
+            "en": "wo (u + eo)",
+            "ja": "ウォ (u+オ)",
+            "es": "wo (como uo)",
+            "de": "wo (wie uo)",
+            "fr": "wo (comme ouo)"
+          },
+          "note": null
+        },
+        {
+          "id": "cvowel_we",
+          "hangul": "ㅞ",
+          "romanization": "we",
+          "katakana": "ウェ",
+          "meaning": {
+            "en": "we (u + e)",
+            "ja": "ウェ (u+エ)",
+            "es": "we (como ue en bueno)",
+            "de": "we (wie ue)",
+            "fr": "we (comme oué)"
+          },
+          "note": null
+        },
+        {
+          "id": "cvowel_wi",
+          "hangul": "ㅟ",
+          "romanization": "wi",
+          "katakana": "ウィ",
+          "meaning": {
+            "en": "wi (u + i)",
+            "ja": "ウィ (u+イ)",
+            "es": "wi (como ui en ruido)",
+            "de": "wi (wie ui)",
+            "fr": "wi (comme oui)"
+          },
+          "note": null
+        },
+        {
+          "id": "cvowel_ui",
+          "hangul": "ㅢ",
+          "romanization": "ui",
+          "katakana": "ウィ / ウイ",
+          "meaning": {
+            "en": "ui (eu + i glide)",
+            "ja": "ウィ / イ (語頭はウイ、語中はイ)",
+            "es": "ui (deslizamiento eu + i)",
+            "de": "ui (Gleitlaut eu + i)",
+            "fr": "ui (glissement eu + i)"
+          },
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "batchim_rules",
+      "icon": "waveform",
+      "isPro": true,
+      "title": {
+        "en": "Batchim & Sound Rules",
+        "ja": "パッチムと発音規則",
+        "es": "Batchim y reglas de sonido",
+        "de": "Batchim und Lautregeln",
+        "fr": "Batchim et règles de prononciation"
+      },
+      "subtitle": {
+        "en": "Final consonants and Korean sound changes",
+        "ja": "終声パッチムと連音化・音変化のルール",
+        "es": "Consonantes finales y cambios fonéticos",
+        "de": "Auslautkonsonanten und Lautwechsel",
+        "fr": "Consonnes finales et changements sonores"
+      },
+      "items": [
+        {
+          "id": "batchim_bap",
+          "hangul": "밥",
+          "romanization": "bap",
+          "katakana": "パプ",
+          "meaning": {
+            "en": "cooked rice / meal",
+            "ja": "ご飯 / 食事",
+            "es": "arroz cocido / comida",
+            "de": "gekochter Reis / Mahlzeit",
+            "fr": "riz cuit / repas"
+          },
+          "note": {
+            "en": "Final ㅂ is unreleased [p]: close your lips cleanly without puffing air out.",
+            "ja": "パッチムㅂは無破裂音[p]で、息を出さずに唇を閉じて音を止めます。",
+            "es": "La ㅂ final no suelta aire [p]: cierra los labios suavemente sin aspirar.",
+            "de": "Das finale ㅂ wird nicht gelöst [p]: Schließe die Lippen sauber ohne Luftstoß.",
+            "fr": "Le ㅂ final est implosif [p] : fermez les lèvres sans relâcher d'air."
+          }
+        },
+        {
+          "id": "batchim_ot",
+          "hangul": "옷",
+          "romanization": "ot",
+          "katakana": "オッ",
+          "meaning": {
+            "en": "clothes",
+            "ja": "服",
+            "es": "ropa",
+            "de": "Kleidung",
+            "fr": "vêtements"
+          },
+          "note": {
+            "en": "Final ㅅ neutralizes to an unreleased [t] stop when at the end of a syllable.",
+            "ja": "パッチムㅅは音節末では[s]ではなく、舌先を歯茎につけて止める[t]の音になります。",
+            "es": "La ㅅ final se neutraliza en una [t] sin liberación al final de la sílaba.",
+            "de": "Das finale ㅅ wird am Silbenende zu einem ungelösten [t] neutralisiert.",
+            "fr": "Le ㅅ final se neutralise en un [t] implosif en fin de syllabe."
+          }
+        },
+        {
+          "id": "batchim_kkot",
+          "hangul": "꽃",
+          "romanization": "kkot",
+          "katakana": "ッコッ",
+          "meaning": {
+            "en": "flower",
+            "ja": "花",
+            "es": "flor",
+            "de": "Blume",
+            "fr": "fleur"
+          },
+          "note": {
+            "en": "Final ㅊ also neutralizes to unreleased [t] when standing alone, though before a vowel it links as ch.",
+            "ja": "パッチムㅊも単独では[t]と発音されますが、後ろに母音が続くと連音化してchの音が出ます。",
+            "es": "La ㅊ final también se pronuncia [t] cuando va sola, pero ante vocal enlaza como ch.",
+            "de": "Auch finales ㅊ wird alleinstehend zu [t], klingt vor einem Vokal aber wieder wie ch.",
+            "fr": "Le ㅊ final se prononce aussi [t] isolément, mais se lie en ch devant une voyelle."
+          }
+        },
+        {
+          "id": "batchim_gungmul",
+          "hangul": "국물",
+          "romanization": "gungmul",
+          "katakana": "クンムル",
+          "meaning": {
+            "en": "broth / soup",
+            "ja": "スープ / だし汁",
+            "es": "caldo / sopa",
+            "de": "Brühe / Suppe",
+            "fr": "bouillon / soupe"
+          },
+          "note": {
+            "en": "Nasal assimilation: final ㄱ before nasal ㅁ shifts to [ng], pronounced gungmul.",
+            "ja": "鼻音化: パッチムㄱの後ろに鼻音ㅁが来ると、ㄱが[ng]に変化してクンムルと発音されます。",
+            "es": "Asimilación nasal: la ㄱ final antes de ㅁ nasal cambia a [ng] y suena gungmul.",
+            "de": "Nasalassimilation: Finales ㄱ vor nasalem ㅁ wird zu [ng], gesprochen gungmul.",
+            "fr": "Assimilation nasale : le ㄱ final devant ㅁ nasal devient [ng], prononcé gungmul."
+          }
+        },
+        {
+          "id": "batchim_gachi",
+          "hangul": "같이",
+          "romanization": "gachi",
+          "katakana": "カチ",
+          "meaning": {
+            "en": "together",
+            "ja": "一緒に",
+            "es": "juntos",
+            "de": "zusammen",
+            "fr": "ensemble"
+          },
+          "note": {
+            "en": "Palatalization: final ㅌ followed by 이 shifts from [t] to [ch], pronounced gachi.",
+            "ja": "口蓋音化: パッチムㅌの後ろに이が続くと、ㅌが[ch]に変化してカチと発音されます。",
+            "es": "Palatalización: la ㅌ final seguida de 이 cambia de [t] a [ch] y suena gachi.",
+            "de": "Palatalisierung: Finales ㅌ vor 이 verschiebt sich von [t] zu [ch], gesprochen gachi.",
+            "fr": "Palatalisation : le ㅌ final suivi de 이 passe de [t] à [ch], prononcé gachi."
+          }
+        },
+        {
+          "id": "batchim_hanguk",
+          "hangul": "한국",
+          "romanization": "hanguk",
+          "katakana": "ハングク",
+          "meaning": {
+            "en": "South Korea / Korea",
+            "ja": "韓国",
+            "es": "Corea",
+            "de": "Korea",
+            "fr": "Corée"
+          },
+          "note": {
+            "en": "Final ㄱ is an unreleased [k] stop: raise the back of your tongue to block airflow.",
+            "ja": "パッチムㄱは無破裂音[k]で、舌の奥を上あごに当てて息を止めます。",
+            "es": "La ㄱ final es una [k] sin liberación: eleva la parte posterior de la lengua para detener el aire.",
+            "de": "Finales ㄱ ist ein ungelöstes [k]: Hebe den hinteren Zungenrücken, um den Luftstrom zu stoppen.",
+            "fr": "Le ㄱ final est un [k] implosif : levez l'arrière de la langue pour bloquer l'air."
+          }
+        },
+        {
+          "id": "batchim_chaek",
+          "hangul": "책",
+          "romanization": "chaek",
+          "katakana": "チェク",
+          "meaning": {
+            "en": "book",
+            "ja": "本",
+            "es": "libro",
+            "de": "Buch",
+            "fr": "livre"
+          },
+          "note": {
+            "en": "Initial ㅊ is strongly aspirated [ch], while final ㄱ ends as an unreleased [k].",
+            "ja": "初声ㅊは強い有気音で息を出し、パッチムㄱは息を止める無破裂音[k]で終わります。",
+            "es": "La ㅊ inicial es aspirada [ch] y la ㄱ final cierra con una [k] sin soltar aire.",
+            "de": "Anlautendes ㅊ ist stark behaucht [ch], während finales ㄱ als ungelöstes [k] endet.",
+            "fr": "Le ㅊ initial est fortement aspiré [ch], tandis que le ㄱ final se termine en [k] implosif."
+          }
+        },
+        {
+          "id": "batchim_iktta",
+          "hangul": "읽다",
+          "romanization": "iktta",
+          "katakana": "イクッタ",
+          "meaning": {
+            "en": "to read",
+            "ja": "読む",
+            "es": "leer",
+            "de": "lesen",
+            "fr": "lire"
+          },
+          "note": {
+            "en": "Double batchim ㄺ simplifies to [k] before a consonant, and ㄷ tenses to [tt]: iktta.",
+            "ja": "二重パッチムㄺは子音の前では[k]だけ残り、後ろのㄷが濃音化してイクッタと発音されます。",
+            "es": "El batchim doble ㄺ se reduce a [k] ante consonante y ㄷ se tensa a [tt]: iktta.",
+            "de": "Doppel-Batchim ㄺ wird vor Konsonant zu [k] vereinfacht und ㄷ gespannt zu [tt]: iktta.",
+            "fr": "Le double batchim ㄺ se simplifie en [k] devant une consonne et ㄷ se tend en [tt] : iktta."
+          }
+        },
+        {
+          "id": "batchim_meogeoyo",
+          "hangul": "먹어요",
+          "romanization": "meogeoyo",
+          "katakana": "モゴヨ",
+          "meaning": {
+            "en": "eat (polite)",
+            "ja": "食べます",
+            "es": "como / comes (cortés)",
+            "de": "esse / isst (höflich)",
+            "fr": "mange (poli)"
+          },
+          "note": {
+            "en": "Liaison (resyllabification): final ㄱ moves into the silent ㅇ of 어, sounding like 머거요.",
+            "ja": "連音化: パッチムㄱが次の無音ㅇに移り、全体としてモゴヨ(머거요)のようにつながります。",
+            "es": "Enlace silábico: la ㄱ final pasa a la ㅇ muda de 어 y suena como 머거요.",
+            "de": "Bindung: Finales ㄱ wandert in das stumme ㅇ von 어 und klingt wie 머거요.",
+            "fr": "Liaison syllabique : le ㄱ final passe dans le ㅇ muet de 어 et sonne comme 머거요."
+          }
+        },
+        {
+          "id": "batchim_silla",
+          "hangul": "신라",
+          "romanization": "silla",
+          "katakana": "シルラ",
+          "meaning": {
+            "en": "Silla (ancient Korean kingdom)",
+            "ja": "新羅 (古代朝鮮の王朝)",
+            "es": "Silla (antiguo reino coreano)",
+            "de": "Silla (altes koreanisches Reich)",
+            "fr": "Silla (ancien royaume coréen)"
+          },
+          "note": {
+            "en": "Liquidization: when ㄴ meets ㄹ, ㄴ assimilates to [l], producing a smooth double ll sound.",
+            "ja": "流音化: パッチムㄴの後ろにㄹが来ると、ㄴが[l]に変化して滑らかなシルラになります。",
+            "es": "Liquidación: cuando ㄴ se encuentra con ㄹ, ㄴ cambia a [l] y suena como una ll suave.",
+            "de": "Liquidierung: Trifft ㄴ auf ㄹ, wird ㄴ zu [l] assimiliert und klingt wie ein weiches ll.",
+            "fr": "Liquidation : lorsque ㄴ rencontre ㄹ, ㄴ s'assimile en [l], produisant un double ll fluide."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kpop_words",
+      "icon": "music.note",
+      "isPro": true,
+      "title": {
+        "en": "K-Pop Essentials",
+        "ja": "K-POP必須ワード",
+        "es": "Esenciales de K-Pop",
+        "de": "K-Pop-Grundwortschatz",
+        "fr": "Essentiels K-Pop"
+      },
+      "subtitle": {
+        "en": "10 words heard in every song and concert",
+        "ja": "歌詞やライブでよく聞く10語",
+        "es": "10 palabras de canciones y conciertos",
+        "de": "10 Wörter aus Songs und Konzerten",
+        "fr": "10 mots entendus en chanson et concert"
+      },
+      "items": [
+        {
+          "id": "kpop_sarang",
+          "hangul": "사랑",
+          "romanization": "sarang",
+          "katakana": "サラン",
+          "meaning": {
+            "en": "love",
+            "ja": "愛",
+            "es": "amor",
+            "de": "Liebe",
+            "fr": "amour"
+          },
+          "note": null
+        },
+        {
+          "id": "kpop_norae",
+          "hangul": "노래",
+          "romanization": "norae",
+          "katakana": "ノレ",
+          "meaning": {
+            "en": "song",
+            "ja": "歌",
+            "es": "canción",
+            "de": "Lied",
+            "fr": "chanson"
+          },
+          "note": null
+        },
+        {
+          "id": "kpop_mudae",
+          "hangul": "무대",
+          "romanization": "mudae",
+          "katakana": "ムデ",
+          "meaning": {
+            "en": "stage / performance",
+            "ja": "ステージ / 舞台",
+            "es": "escenario",
+            "de": "Bühne",
+            "fr": "scène"
+          },
+          "note": null
+        },
+        {
+          "id": "kpop_paen",
+          "hangul": "팬",
+          "romanization": "paen",
+          "katakana": "ペン",
+          "meaning": {
+            "en": "fan",
+            "ja": "ファン",
+            "es": "fan",
+            "de": "Fan",
+            "fr": "fan"
+          },
+          "note": null
+        },
+        {
+          "id": "kpop_eungwon",
+          "hangul": "응원",
+          "romanization": "eungwon",
+          "katakana": "ウンウォン",
+          "meaning": {
+            "en": "cheering / support",
+            "ja": "応援",
+            "es": "ánimo / apoyo",
+            "de": "Anfeuerung / Unterstützung",
+            "fr": "encouragement / soutien"
+          },
+          "note": null
+        },
+        {
+          "id": "kpop_keombaek",
+          "hangul": "컴백",
+          "romanization": "keombaek",
+          "katakana": "コムベク",
+          "meaning": {
+            "en": "comeback",
+            "ja": "カムバック",
+            "es": "regreso / comeback",
+            "de": "Comeback",
+            "fr": "retour / comeback"
+          },
+          "note": null
+        },
+        {
+          "id": "kpop_gasa",
+          "hangul": "가사",
+          "romanization": "gasa",
+          "katakana": "カサ",
+          "meaning": {
+            "en": "lyrics",
+            "ja": "歌詞",
+            "es": "letra (de canción)",
+            "de": "Liedtext",
+            "fr": "paroles"
+          },
+          "note": null
+        },
+        {
+          "id": "kpop_chum",
+          "hangul": "춤",
+          "romanization": "chum",
+          "katakana": "チュム",
+          "meaning": {
+            "en": "dance",
+            "ja": "ダンス / 踊り",
+            "es": "baile",
+            "de": "Tanz",
+            "fr": "danse"
+          },
+          "note": null
+        },
+        {
+          "id": "kpop_byeol",
+          "hangul": "별",
+          "romanization": "byeol",
+          "katakana": "ピョル",
+          "meaning": {
+            "en": "star",
+            "ja": "星",
+            "es": "estrella",
+            "de": "Stern",
+            "fr": "étoile"
+          },
+          "note": null
+        },
+        {
+          "id": "kpop_kkum",
+          "hangul": "꿈",
+          "romanization": "kkum",
+          "katakana": "ックム",
+          "meaning": {
+            "en": "dream",
+            "ja": "夢",
+            "es": "sueño",
+            "de": "Traum",
+            "fr": "rêve"
+          },
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "kdrama_words",
+      "icon": "tv",
+      "isPro": true,
+      "title": {
+        "en": "K-Drama Expressions",
+        "ja": "韓国ドラマの定番フレーズ",
+        "es": "Expresiones de K-Drama",
+        "de": "K-Drama-Ausdrücke",
+        "fr": "Expressions de K-Drama"
+      },
+      "subtitle": {
+        "en": "10 everyday greetings and reactions",
+        "ja": "日常のあいさつとリアクション10選",
+        "es": "10 saludos y reacciones cotidianas",
+        "de": "10 alltägliche Grüße und Reaktionen",
+        "fr": "10 salutations et réactions du quotidien"
+      },
+      "items": [
+        {
+          "id": "kdrama_annyeonghaseyo",
+          "hangul": "안녕하세요",
+          "romanization": "annyeonghaseyo",
+          "katakana": "アンニョンハセヨ",
+          "meaning": {
+            "en": "hello (polite)",
+            "ja": "こんにちは (丁寧)",
+            "es": "hola (cortés)",
+            "de": "hallo (höflich)",
+            "fr": "bonjour (poli)"
+          },
+          "note": null
+        },
+        {
+          "id": "kdrama_gamsahamnida",
+          "hangul": "감사합니다",
+          "romanization": "gamsahamnida",
+          "katakana": "カムサハムニダ",
+          "meaning": {
+            "en": "thank you (formal)",
+            "ja": "ありがとうございます",
+            "es": "muchas gracias (formal)",
+            "de": "vielen Dank (formell)",
+            "fr": "merci beaucoup (formel)"
+          },
+          "note": null
+        },
+        {
+          "id": "kdrama_mianhaeyo",
+          "hangul": "미안해요",
+          "romanization": "mianhaeyo",
+          "katakana": "ミアネヨ",
+          "meaning": {
+            "en": "I am sorry (polite)",
+            "ja": "ごめんなさい",
+            "es": "lo siento (cortés)",
+            "de": "es tut mir leid (höflich)",
+            "fr": "je suis désolé (poli)"
+          },
+          "note": null
+        },
+        {
+          "id": "kdrama_gwaenchanayo",
+          "hangul": "괜찮아요",
+          "romanization": "gwaenchanayo",
+          "katakana": "ケンチャナヨ",
+          "meaning": {
+            "en": "it is okay / are you okay?",
+            "ja": "大丈夫です",
+            "es": "está bien / ¿estás bien?",
+            "de": "alles gut / geht es dir gut?",
+            "fr": "ça va / tout va bien ?"
+          },
+          "note": null
+        },
+        {
+          "id": "kdrama_jinjja",
+          "hangul": "진짜",
+          "romanization": "jinjja",
+          "katakana": "チンチャ",
+          "meaning": {
+            "en": "really / truly",
+            "ja": "本当に / マジで",
+            "es": "de verdad / en serio",
+            "de": "wirklich / echt",
+            "fr": "vraiment / sérieux"
+          },
+          "note": null
+        },
+        {
+          "id": "kdrama_daebak",
+          "hangul": "대박",
+          "romanization": "daebak",
+          "katakana": "テバク",
+          "meaning": {
+            "en": "awesome / jackpot",
+            "ja": "すごい / 大当たり",
+            "es": "genial / increíble",
+            "de": "krass / Volltreffer",
+            "fr": "génial / incroyable"
+          },
+          "note": null
+        },
+        {
+          "id": "kdrama_eomeo",
+          "hangul": "어머",
+          "romanization": "eomeo",
+          "katakana": "オモ",
+          "meaning": {
+            "en": "oh my / goodness",
+            "ja": "あら / まあ",
+            "es": "ay / Dios mío",
+            "de": "oh je / meine Güte",
+            "fr": "oh là là / mon Dieu"
+          },
+          "note": null
+        },
+        {
+          "id": "kdrama_jamkkanman",
+          "hangul": "잠깐만",
+          "romanization": "jamkkanman",
+          "katakana": "チャムカンマン",
+          "meaning": {
+            "en": "just a moment",
+            "ja": "ちょっと待って",
+            "es": "un momento",
+            "de": "einen Moment",
+            "fr": "un instant"
+          },
+          "note": null
+        },
+        {
+          "id": "kdrama_gomawo",
+          "hangul": "고마워",
+          "romanization": "gomawo",
+          "katakana": "コマウォ",
+          "meaning": {
+            "en": "thanks (casual)",
+            "ja": "ありがとう (親しい間柄)",
+            "es": "gracias (informal)",
+            "de": "danke (locker)",
+            "fr": "merci (familier)"
+          },
+          "note": null
+        },
+        {
+          "id": "kdrama_hwaiting",
+          "hangul": "화이팅",
+          "romanization": "hwaiting",
+          "katakana": "ファイティン",
+          "meaning": {
+            "en": "you can do it / good luck",
+            "ja": "ファイト / がんばれ",
+            "es": "tú puedes / ¡ánimo!",
+            "de": "du schaffst das / viel Erfolg",
+            "fr": "courage / bonne chance"
+          },
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "food_travel",
+      "icon": "airplane",
+      "isPro": true,
+      "title": {
+        "en": "Food & Travel",
+        "ja": "グルメと旅行",
+        "es": "Comida y viaje",
+        "de": "Essen und Reisen",
+        "fr": "Cuisine et voyage"
+      },
+      "subtitle": {
+        "en": "10 phrases for dining out and getting around",
+        "ja": "食事や移動に使える10フレーズ",
+        "es": "10 palabras útiles para comer y viajar",
+        "de": "10 Begriffe für Restaurant und Reise",
+        "fr": "10 mots utiles au restaurant et en voyage"
+      },
+      "items": [
+        {
+          "id": "food_kimchi",
+          "hangul": "김치",
+          "romanization": "kimchi",
+          "katakana": "キムチ",
+          "meaning": {
+            "en": "kimchi (fermented cabbage)",
+            "ja": "キムチ",
+            "es": "kimchi",
+            "de": "Kimchi",
+            "fr": "kimchi"
+          },
+          "note": null
+        },
+        {
+          "id": "food_bibimbap",
+          "hangul": "비빔밥",
+          "romanization": "bibimbap",
+          "katakana": "ピビンバ",
+          "meaning": {
+            "en": "bibimbap (mixed rice bowl)",
+            "ja": "ビビンバ",
+            "es": "bibimbap (bol de arroz mixto)",
+            "de": "Bibimbap (Reisschale)",
+            "fr": "bibimbap (bol de riz garni)"
+          },
+          "note": null
+        },
+        {
+          "id": "food_mul",
+          "hangul": "물",
+          "romanization": "mul",
+          "katakana": "ムル",
+          "meaning": {
+            "en": "water",
+            "ja": "水",
+            "es": "agua",
+            "de": "Wasser",
+            "fr": "eau"
+          },
+          "note": null
+        },
+        {
+          "id": "food_keopi",
+          "hangul": "커피",
+          "romanization": "keopi",
+          "katakana": "コピ",
+          "meaning": {
+            "en": "coffee",
+            "ja": "コーヒー",
+            "es": "café",
+            "de": "Kaffee",
+            "fr": "café"
+          },
+          "note": null
+        },
+        {
+          "id": "travel_eolmayeyo",
+          "hangul": "얼마예요",
+          "romanization": "eolmayeyo",
+          "katakana": "オルマエヨ",
+          "meaning": {
+            "en": "how much is it?",
+            "ja": "いくらですか",
+            "es": "¿cuánto cuesta?",
+            "de": "wie viel kostet das?",
+            "fr": "combien ça coûte ?"
+          },
+          "note": null
+        },
+        {
+          "id": "travel_hwajangsil",
+          "hangul": "화장실",
+          "romanization": "hwajangsil",
+          "katakana": "ファジャンシル",
+          "meaning": {
+            "en": "restroom",
+            "ja": "トイレ / お手洗い",
+            "es": "baño",
+            "de": "Toilette",
+            "fr": "toilettes"
+          },
+          "note": null
+        },
+        {
+          "id": "travel_jihacheol",
+          "hangul": "지하철",
+          "romanization": "jihacheol",
+          "katakana": "チハチョル",
+          "meaning": {
+            "en": "subway",
+            "ja": "地下鉄",
+            "es": "metro",
+            "de": "U-Bahn",
+            "fr": "métro"
+          },
+          "note": null
+        },
+        {
+          "id": "travel_gonghang",
+          "hangul": "공항",
+          "romanization": "gonghang",
+          "katakana": "コンハン",
+          "meaning": {
+            "en": "airport",
+            "ja": "空港",
+            "es": "aeropuerto",
+            "de": "Flughafen",
+            "fr": "aéroport"
+          },
+          "note": null
+        },
+        {
+          "id": "travel_yeongsujeung",
+          "hangul": "영수증",
+          "romanization": "yeongsujeung",
+          "katakana": "ヨンスジュン",
+          "meaning": {
+            "en": "receipt",
+            "ja": "レシート / 領収書",
+            "es": "recibo / ticket",
+            "de": "Quittung / Kassenbon",
+            "fr": "reçu / ticket de caisse"
+          },
+          "note": null
+        },
+        {
+          "id": "food_masisseoyo",
+          "hangul": "맛있어요",
+          "romanization": "masisseoyo",
+          "katakana": "マシッソヨ",
+          "meaning": {
+            "en": "it is delicious",
+            "ja": "おいしいです",
+            "es": "está delicioso",
+            "de": "es ist lecker",
+            "fr": "c'est délicieux"
+          },
+          "note": null
+        }
+      ]
+    }
+  ]
+}
